@@ -594,10 +594,6 @@ You can test the robot from any browser on `RobotNet` without the Pi, for exampl
 
 ---
 
-## License
-
-Add a license here (for example MIT) if you want others to reuse the code.
-
 ## Author
 
-Navindu, Computer Science undergraduate, General Sir John Kotelawala Defence University (KDU).
+Navindu Subasinghe, Computer Science undergraduate at General Sir John Kotelawala Defence University.
