@@ -2,7 +2,7 @@
 
 An autonomous robot for award ceremonies. It recognises one enrolled guest by face, drives up to them, stops about 1 metre away, raises a tray carrying the certificate, and drives back to its start position when an operator taps **GO HOME**.
 
-The robot is controlled entirely from a phone. No laptop is needed on the day.
+The robot is controlled entirely from a website.
 
 ---
 
