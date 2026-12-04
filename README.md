@@ -594,6 +594,8 @@ You can test the robot from any browser on `RobotNet` without the Pi, for exampl
 
 ---
 
+![Wiring diagram](https://github.com/NaviyaGaming/Smart_Robot_For_Award_Distribution/blob/main/smart-robot-for-award-system.png)
+
 ## Author
 
 Navindu Subasinghe, Computer Science undergraduate at General Sir John Kotelawala Defence University.
